@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://casediy.ru/sitemap.xml
